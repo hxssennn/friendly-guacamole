@@ -1,0 +1,54 @@
+/* basic box style */
+.box {
+  width: 100px;
+  height: 100px;
+  background: red; /* basic color */
+  margin: 15px;
+}
+
+/* rotates the box */
+.r {
+  transform: rotate(20deg);
+}
+
+/* makes the box bigger */
+.s {
+  transform: scale(1.4);
+}
+
+/* moves the box right and down */
+.t {
+  transform: translate(30px, 10px);
+}
+
+/* tilts the box */
+.k {
+  transform: skew(20deg);
+}
+
+/* transitions task */
+.hoverbox {
+  width: 120px;
+  height: 120px;
+  background: blue;
+  transition: transform .5s;
+  margin: 15px;
+}
+.hoverbox:hover {
+  transform: scale(1.2) rotate(15deg);
+}
+
+/* animation task */
+@keyframes move {
+  0% { transform: translate(0); background: green; }
+  50% { transform: translate(100px); background: yellow; }
+  100% { transform: translate(0); background: green; }
+}
+
+.anim {
+  width: 120px;
+  height: 120px;
+  background: green;
+  animation: move 2s infinite;
+  margin: 15px;
+}
